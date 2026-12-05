@@ -1,0 +1,12 @@
+# 知识资产声明 —— dsh-release-archiver 仓（S4 批量起草 2026-12-06；role/资产为机器草稿，待核）
+schema: pkm/entry/v0
+repo: dsh-release-archiver
+role: 把一条原本依赖平台定时任务 + AI 编排的流程，变成**独立项目**：判据写在脚本里、坑写在台账里、
+owner: SIWPAN
+assets:
+  - path: docs/*.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
